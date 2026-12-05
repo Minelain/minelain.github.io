@@ -208,7 +208,7 @@
 
 .three-section .questionnaire-btn {
     background-color: transparent;
-    border-color: #ffa401;
+    border-color: #9fe7ff;
 }
 
 .three-section .questionnaire-btn.disabled,
@@ -271,7 +271,7 @@
     padding: 1.5em;
     min-width: 200px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(255, 164, 1, 0.1);
+    box-shadow: 0 4px 15px rgba(159, 231, 255, 0.1);
     flex-shrink: 0;
 }
 
@@ -280,7 +280,7 @@
     font-size: 1.1em;
     font-weight: 600;
     margin-bottom: 0.5em;
-    text-shadow: 0 0 10px rgba(255, 164, 1, 0.5);
+    text-shadow: 0 0 10px rgba(159, 231, 255, 0.5);
 }
 
 .three-section .player-status {
@@ -468,18 +468,18 @@
 
 .five-section .block .spoller-item {
     padding: 1.563em;
-    border-bottom: 3px solid rgba(255, 164, 1, 0.25);
+    border-bottom: 3px solid rgba(159, 231, 255, 0.3);
     user-select: none;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .five-section .block .spoller-item:first-child {
-    border-top: 3px solid rgba(255, 164, 1, 0.25);
+    border-top: 3px solid rgba(159, 231, 255, 0.3);
 }
 
 .five-section .block .spoller-item.active {
-    background: rgba(255, 164, 1, 0.1);
+    background: rgba(159, 231, 255, 0.1);
 }
 
 .five-section .block .spoller-item.active .spoller-item-desc {
@@ -722,7 +722,7 @@
 }
 
 @media (max-width: 720px) {
-    .first-section { margin-top: 100px; height: 300px;}
+    .first-section { margin-top: 100px; height: auto; min-height: 300px; padding-bottom: 24px;}
     .first-section .info-block { max-width: 400px; }
     .first-section .info-block .buy-penetration-top { margin-top: 30px; }
     .first-section .bg-image { top: 5px; }
