@@ -121,7 +121,8 @@ def root_prefix(slug):
 def site_chrome():
     news = (ROOT / "news.html").read_text(encoding="utf-8")
     header = re.search(r"<header.*?</header>", news, re.S).group(0)
-    svg = re.search(r"<svg width=\"0\".*?</svg>", news, re.S).group(0)
+    m = re.search(r"<svg width=\"0\".*?</svg>", news, re.S)   # скрытые SVG-определения (сейчас их нет)
+    svg = m.group(0) if m else ""
     return header, svg, ""   # мобильное меню теперь в js/menu.js
 
 

@@ -112,7 +112,7 @@
   }
   window.MineFX = { burst: burst };
 
-  var logo = $('header a img.logo-image');
+  var logo = $('header a .logo-image');
   if (logo) {
     logo.closest('a').addEventListener('click', function (e) {
       var onHome = here === 'index.html';
